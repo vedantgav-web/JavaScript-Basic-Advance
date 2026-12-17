@@ -1,7 +1,7 @@
 # JavaScript-Basic-Advance
 Hello ! This repo is complete guide for learning javascript from basic to advance
 
-\# JavaScript 0 to Hero 🚀 
+\# JavaScript Basic to Advance 🚀 
 
 This repository is my structured learning workspace, personal notes, and hands-on practice codebase for mastering JavaScript from fundamentals to real-world browser development. 
 
